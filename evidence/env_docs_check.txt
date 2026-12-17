@@ -1,0 +1,8 @@
+[INFO] Settings fields: 12 -> APP_ENV, APP_DEBUG, APP_LOG_LEVEL, APP_DATABASE_URL, APP_REDIS_URL, APP_OSS_ENDPOINT, APP_OSS_BUCKET_MEDIA, APP_OSS_BUCKET_EXPORTS, APP_KMS_REGION, APP_JWT_ISSUER, APP_JWT_ACCESS_TTL_SECONDS, APP_CORS_ORIGINS
+[INFO] documented rows in env-vars.md: 12
+[PASS] every Settings field is documented (no missing rows)
+[PASS] every documented variable maps to a Settings field (no extra rows)
+[PASS] no duplicate rows
+[PASS] one-to-one correspondence: 12 Settings fields == 12 documented variables
+[PASS] Sensitive column matches SecretStr fields: APP_DATABASE_URL, APP_REDIS_URL
+RESULT: PASS

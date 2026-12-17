@@ -1,0 +1,38 @@
+$ python -c 'from app.core.config import load_settings; load_settings()'   # full stderr for each prod failure case
+
+=== case 1: prod + APP_DEBUG=true ===
+exit code: 1
+stderr:
+Configuration validation failed: APP_DEBUG
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    load_settings()
+    ~~~~~~~~~~~~~^^
+  File "app\core\config.py", line 165, in load_settings
+    raise ConfigError(fields) from None
+app.core.config.ConfigError: Invalid configuration fields: APP_DEBUG
+
+=== case 2: prod + APP_CORS_ORIGINS contains * ===
+exit code: 1
+stderr:
+Configuration validation failed: APP_CORS_ORIGINS
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    load_settings()
+    ~~~~~~~~~~~~~^^
+  File "app\core\config.py", line 165, in load_settings
+    raise ConfigError(fields) from None
+app.core.config.ConfigError: Invalid configuration fields: APP_CORS_ORIGINS
+
+=== case 3: prod + APP_DATABASE_URL without sslmode=require ===
+exit code: 1
+stderr:
+Configuration validation failed: APP_DATABASE_URL
+Traceback (most recent call last):
+  File "<string>", line 2, in <module>
+    load_settings()
+    ~~~~~~~~~~~~~^^
+  File "app\core\config.py", line 165, in load_settings
+    raise ConfigError(fields) from None
+app.core.config.ConfigError: Invalid configuration fields: APP_DATABASE_URL
+

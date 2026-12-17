@@ -1,0 +1,15 @@
+$ APP_ENV=prod APP_DEBUG=false ... python -m app.core.config check   # APP_REDIS_URL, APP_KMS_REGION left unset
+APP_ENV: set
+APP_DEBUG: set
+APP_LOG_LEVEL: set
+APP_DATABASE_URL: set
+APP_REDIS_URL: unset
+APP_OSS_ENDPOINT: set
+APP_OSS_BUCKET_MEDIA: set
+APP_OSS_BUCKET_EXPORTS: set
+APP_KMS_REGION: unset
+APP_JWT_ISSUER: set
+APP_JWT_ACCESS_TTL_SECONDS: set
+APP_CORS_ORIGINS: set
+
+exit code: 0

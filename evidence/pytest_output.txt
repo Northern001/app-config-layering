@@ -1,0 +1,35 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.5, pytest-9.2.0, pluggy-1.7.0 -- .venv\Scripts\python.exe
+rootdir: .
+collecting ... collected 28 items
+
+tests/test_config.py::test_valid_prod_settings_load PASSED               [  3%]
+tests/test_config.py::test_settings_has_all_required_env_variables PASSED [  7%]
+tests/test_config.py::test_cors_origins_comma_separated_and_log_level_case_insensitive PASSED [ 10%]
+tests/test_config.py::test_non_prod_environments_skip_prod_only_rules PASSED [ 14%]
+tests/test_config.py::test_only_app_prefixed_variables_are_read PASSED   [ 17%]
+tests/test_config.py::test_unknown_app_variables_are_ignored PASSED      [ 21%]
+tests/test_config.py::test_prod_debug_true_fails PASSED                  [ 25%]
+tests/test_config.py::test_prod_cors_wildcard_fails PASSED               [ 28%]
+tests/test_config.py::test_prod_database_without_sslmode_require_fails PASSED [ 32%]
+tests/test_config.py::test_all_three_prod_failures_are_listed_together PASSED [ 35%]
+tests/test_config.py::test_missing_fields_are_reported_by_name PASSED    [ 39%]
+tests/test_config.py::test_invalid_enum_and_type_reported_without_values PASSED [ 42%]
+tests/test_config.py::test_non_positive_ttl_is_rejected PASSED           [ 46%]
+tests/test_config.py::test_failure_logs_contain_only_field_names_not_values PASSED [ 50%]
+tests/test_config.py::test_sensitive_fields_print_as_masked PASSED       [ 53%]
+tests/test_config.py::test_settings_logged_object_masks_secrets PASSED   [ 57%]
+tests/test_config.py::test_env_docs_match_settings_one_to_one PASSED     [ 60%]
+tests/test_config.py::test_env_docs_checker_detects_missing_and_doc_only_rows PASSED [ 64%]
+tests/test_config.py::test_dev_loads_dotenv_file PASSED                  [ 67%]
+tests/test_config.py::test_dotenv_is_ignored_in_prod_env PASSED          [ 71%]
+tests/test_config.py::test_dotenv_is_ignored_in_test_env PASSED          [ 75%]
+tests/test_config.py::test_dotenv_not_loaded_when_app_env_is_unset PASSED [ 78%]
+tests/test_config.py::test_explicit_env_file_is_ignored_unless_dev PASSED [ 82%]
+tests/test_config.py::test_check_lines_report_presence_only PASSED       [ 85%]
+tests/test_config.py::test_check_command_cli_output_names_and_presence_only PASSED [ 89%]
+tests/test_config.py::test_check_command_cli_with_unset_variables PASSED [ 92%]
+tests/test_config.py::test_cli_without_check_prints_usage PASSED         [ 96%]
+tests/test_config.py::test_get_settings_is_cached PASSED                 [100%]
+
+============================= 28 passed in 1.15s ==============================
